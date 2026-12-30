@@ -16,14 +16,14 @@ The objective is to develop an image classification model capable of recognising
 <table>
   <tr>
     <td align="center">
-      <img src="imgs/flip_1_17.jpg" width="300">
-      <br>
-      <em>Flip Image</em>
+      <strong>Flip Image</strong>
+      <br><br>
+      <img src="imgs/flip_1_17.jpg" width="250">
     </td>
     <td align="center">
-      <img src="imgs/notflip_3_20.jpg" width="300">
-      <br>
-      <em>Non Flip Image</em>
+      <strong>Not Flip Image</strong>
+      <br><br>
+      <img src="imgs/notflip_3_20.jpg" width="250">
     </td>
   </tr>
 </table>
