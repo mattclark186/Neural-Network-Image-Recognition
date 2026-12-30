@@ -13,6 +13,8 @@ This project uses a Convolutional Neural Network (CNN) to classify images of a b
 
 The objective is to develop an image classification model capable of recognising page-flipping movements from individual images.
 
+The final model achieves **94.0% accuracy** and **93.8% F1 score** on the unseen test data.
+
 <table>
   <tr>
     <td align="center">
@@ -83,15 +85,7 @@ The model is trained using the training dataset, with validation data used to mo
 
 ## 📊 Model Evaluation
 
-Model performance is evaluated using:
-
-- **Accuracy:** The proportion of images correctly classified.
-- **F1 Score:** The harmonic mean of precision and recall.
-- **Loss:** A measure of the model's prediction error.
-
-The final model is evaluated against a separate test dataset to assess its ability to classify previously unseen images.
-
-### Results
+The final model is evaluated using the separate test dataset to assess its ability to classify previously unseen images. The results below show that the CNN is able to recognise patters in the images well and doesn't overfit the training data.
 
 | Metric   | Test Performance |
 | -------- | ---------------- |
