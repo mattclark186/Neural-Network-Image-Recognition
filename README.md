@@ -1,6 +1,7 @@
 # CNN Image Recognition
 
 [EDA Notebook](/notebooks/EDA.ipynb)
+
 [CNN Notebook](/notebooks/CNN.ipynb)
 
 ## 📖 Overview
