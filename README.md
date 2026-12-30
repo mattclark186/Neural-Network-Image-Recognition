@@ -1,5 +1,8 @@
 # CNN Image Recognition
 
+[EDA Notebook](/notebooks/EDA.ipynb)
+[CNN Notebook](/notebooks/CNN.ipynb)
+
 ## 📖 Overview
 
 This project uses a Convolutional Neural Network (CNN) to classify images of a book into two categories:
@@ -28,6 +31,8 @@ The images are divided into separate training and testing datasets, with a valid
 
 ## 🛠️ Data Preprocessing
 
+[EDA Notebook](/notebooks/EDA.ipynb)
+
 Several preprocessing steps are applied before training the model:
 
 - Images are converted to greyscale.
@@ -48,6 +53,8 @@ Augmentation is performed on the existing training images rather than increasing
 
 ## 🧠 Model Development
 
+[CNN Notebook](/notebooks/CNN.ipynb)
+
 A Convolutional Neural Network is developed using TensorFlow/Keras. It contains 3 convolutional layers, each followed by a max pooling layer. There is also a dropout layer, randomly deactivating 30% of neurons between each step.
 
 The model is trained using the training dataset, with validation data used to monitor performance during training. Early stopping is implemented to help prevent overfitting by stopping training when validation loss stops improving.
@@ -66,7 +73,7 @@ The final model is evaluated against a separate test dataset to assess its abili
 
 | Metric   | Test Performance |
 | -------- | ---------------- |
-| Accuracy | .94.0%           |
+| Accuracy | 94.0%            |
 | F1 Score | 93.8%            |
 | Loss     | 0.268            |
 
