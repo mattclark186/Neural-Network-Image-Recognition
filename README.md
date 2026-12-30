@@ -13,9 +13,11 @@ This project uses a Convolutional Neural Network (CNN) to classify images of a b
 
 The objective is to develop an image classification model capable of recognising page-flipping movements from individual images.
 
-![Flip Image](/imgs/flip_1_17.jpg)
+**Flip Image**
+<img src="imgs/flip_1_17.jpg" width="300">
 
-![Not Flip Image](/imgs/notflip_3_20.jpg)
+**Not Flip Image**
+<img src="imgs/notflip_3_20.jpg" width="300">
 
 ## 🎯 Project Objectives
 
