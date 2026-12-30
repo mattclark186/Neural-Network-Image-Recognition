@@ -73,6 +73,12 @@ Augmentation is performed on the existing training images rather than increasing
 
 A Convolutional Neural Network is developed using TensorFlow/Keras. It contains 3 convolutional layers, each followed by a max pooling layer. There is also a dropout layer, randomly deactivating 30% of neurons between each step.
 
+<p align="center">
+    <em>CNN Layers and Info</em>
+    <br>
+    <img src="imgs/cnn_layers.jpg" width="600">
+</p>
+
 The model is trained using the training dataset, with validation data used to monitor performance during training. Early stopping is implemented to help prevent overfitting by stopping training when validation loss stops improving.
 
 ## 📊 Model Evaluation
