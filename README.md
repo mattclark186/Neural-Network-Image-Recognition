@@ -76,7 +76,7 @@ A Convolutional Neural Network is developed using TensorFlow/Keras. It contains 
 <p align="center">
     <em>CNN Layers and Info</em>
     <br>
-    <img src="imgs/cnn_layers.jpg" width="600">
+    <img src="imgs/cnn_layers.png" width="600">
 </p>
 
 The model is trained using the training dataset, with validation data used to monitor performance during training. Early stopping is implemented to help prevent overfitting by stopping training when validation loss stops improving.
